@@ -9,11 +9,11 @@
 
 
 ### 📝 Study
-<details><summary> 📆 3-4 Weeks Study</summary>
+<details><summary> 📆 3월 4주차</summary>
 
 <br>
 
-- [[2020-12-29]- Study](https://github.com/Songwonseok/CS-Study/wiki/%5B2020-12-29%5D---Study)
+- [[2020-03-25]- Study](https://github.com/namdh9011/Algo/wiki/%5B2020-03-25%5D-Study)
 
 
 </details>
