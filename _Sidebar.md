@@ -1,4 +1,4 @@
-### [🏡  Home](https://github.com/Songwonseok/CS-Study/wiki)
+### [🏡  Home](https://github.com/namdh9011/Algo/wiki)
 
 
 ### 📄  Documents
