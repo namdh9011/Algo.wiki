@@ -9,6 +9,14 @@
 
 
 ### 📝 Study
+<details><summary> 📆 2021년 3월 5주차</summary>
+
+<br>
+
+- [[2021-03-29]- Study](https://github.com/namdh9011/Algo/wiki/%5B2021-03-29%5D-Study)
+
+
+</details>
 <details><summary> 📆 2021년 3월 4주차</summary>
 
 <br>
@@ -20,12 +28,5 @@
 
 
 </details>
-<details><summary> 📆 2021년 3월 5주차</summary>
 
-<br>
-
-- [[2021-03-29]- Study](https://github.com/namdh9011/Algo/wiki/%5B2021-03-29%5D-Study)
-
-
-</details>
 
