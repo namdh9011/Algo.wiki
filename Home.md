@@ -14,13 +14,11 @@
 ### 📅 2021/03 Study
 |    날짜    |              분류               |
 | :--------: | :---------------------------------------: |
-| [2021-03-25](https://github.com/namdh9011/Algo/wiki/%5B2021-03-25%5D-Study) | 그래프, 그리디 |
-| [2021-03-26](https://github.com/namdh9011/Algo/wiki/%5B2021-03-26%5D-Study) | DFS, 브루트포스 |
-| [2021-03-27](https://github.com/namdh9011/Algo/wiki/%5B2021-03-27%5D-Study) | DP, 브루트포스 |
-| [2021-03-28](https://github.com/namdh9011/Algo/wiki/%5B2021-03-28%5D-Study) | 수학, 문자열, 정렬 |
-| [2021-03-29](https://github.com/namdh9011/Algo/wiki/%5B2021-03-29%5D-Study) | 구현 |
-| [2021-03-30](https://github.com/namdh9011/Algo/wiki/%5B2021-03-30%5D-Study) | 이분탐색 |
 | [2021-03-31](https://github.com/namdh9011/Algo/wiki/%5B2021-03-31%5D-Study) | 수학, DP |
-
-
+| [2021-03-30](https://github.com/namdh9011/Algo/wiki/%5B2021-03-30%5D-Study) | 이분탐색 |
+| [2021-03-29](https://github.com/namdh9011/Algo/wiki/%5B2021-03-29%5D-Study) | 구현 |
+| [2021-03-28](https://github.com/namdh9011/Algo/wiki/%5B2021-03-28%5D-Study) | 수학, 문자열, 정렬 |
+| [2021-03-27](https://github.com/namdh9011/Algo/wiki/%5B2021-03-27%5D-Study) | DP, 브루트포스 |
+| [2021-03-26](https://github.com/namdh9011/Algo/wiki/%5B2021-03-26%5D-Study) | DFS, 브루트포스 |
+| [2021-03-25](https://github.com/namdh9011/Algo/wiki/%5B2021-03-25%5D-Study) | 그래프, 그리디 |
 
