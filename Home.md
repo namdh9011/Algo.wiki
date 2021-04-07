@@ -8,6 +8,8 @@
 ### 📅 2021/04 Study
 |    날짜    |              분류               |
 | :--------: | :---------------------------------------: |
+| [2021-04-07](https://github.com/namdh9011/Algo/wiki/%5B2021-04-07%5D-Study) | 브루트포스 |
+| [2021-04-06](https://github.com/namdh9011/Algo/wiki/%5B2021-04-06%5D-Study) | 구현, 스택 |
 | [2021-04-05](https://github.com/namdh9011/Algo/wiki/%5B2021-04-05%5D-Study) | 구현 |
 | [2021-04-04](https://github.com/namdh9011/Algo/wiki/%5B2021-04-04%5D-Study) | 구현 |
 | [2021-04-03](https://github.com/namdh9011/Algo/wiki/%5B2021-04-03%5D-Study) | 구현, 조합, 트리, BFS, 시뮬, Hash |
