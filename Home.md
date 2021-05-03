@@ -8,6 +8,15 @@
 ### 📅 2021/04 Study
 |    날짜    |              분류               |
 | :--------: | :---------------------------------------: |
+| [2021-04-26](https://github.com/namdh9011/Algo/wiki/%5B2021-04-26%5D-Study) | 문자열 |
+| [2021-04-24](https://github.com/namdh9011/Algo/wiki/%5B2021-04-24%5D-Study) | 문자열, 구현, 트리, DFS |
+| [2021-04-23](https://github.com/namdh9011/Algo/wiki/%5B2021-04-23%5D-Study) | 문자열, 정렬 |
+| [2021-04-18](https://github.com/namdh9011/Algo/wiki/%5B2021-04-18%5D-Study) | 자료구조, Stack |
+| [2021-04-17](https://github.com/namdh9011/Algo/wiki/%5B2021-04-17%5D-Study) | 자료구조, Queue |
+| [2021-04-15](https://github.com/namdh9011/Algo/wiki/%5B2021-04-15%5D-Study) | 자료구조, DeQueue |
+| [2021-04-11](https://github.com/namdh9011/Algo/wiki/%5B2021-04-11%5D-Study) | 정렬 |
+| [2021-04-10](https://github.com/namdh9011/Algo/wiki/%5B2021-04-10%5D-Study) | 문자열 |
+| [2021-04-08](https://github.com/namdh9011/Algo/wiki/%5B2021-04-08%5D-Study) | 그래프, BFS |
 | [2021-04-07](https://github.com/namdh9011/Algo/wiki/%5B2021-04-07%5D-Study) | 브루트포스 |
 | [2021-04-06](https://github.com/namdh9011/Algo/wiki/%5B2021-04-06%5D-Study) | 구현, 스택 |
 | [2021-04-05](https://github.com/namdh9011/Algo/wiki/%5B2021-04-05%5D-Study) | 구현 |
