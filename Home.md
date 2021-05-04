@@ -7,7 +7,7 @@
 
 ## 📚 알고리즘 문제
 
-- [오답 노트](https://github.com/namdh9011/Algo/wiki/%EC%98%A4%EB%8B%B5-%EB%85%B8%ED%8A%B8)
+- [틀린 문제](https://github.com/namdh9011/Algo/wiki/%EC%98%A4%EB%8B%B5-%EB%85%B8%ED%8A%B8)
 
 ### 📅 2021/05 Study
 |    날짜    |              분류               |
