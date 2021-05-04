@@ -4,6 +4,8 @@
 
 <br>
 
+[틀린문제](https://github.com/namdh9011/Algo/wiki/%ED%8B%80%EB%A6%B0-%EB%AC%B8%EC%A0%9C)
+
 ## 📚 알고리즘 문제
 ### 📅 2021/05 Study
 |    날짜    |              분류               |
